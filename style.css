@@ -36,7 +36,8 @@ nav .nav-elements-container{
   display: flex;
   width: 70%;
   justify-content: space-between;
-  height: auto;
+  align-items: center;
+  height: 50px;
 }
 
 
@@ -49,8 +50,12 @@ nav .nav-elements-container{
 ul{
   display: flex;
   list-style: none;
-  align-items:center ;
+  align-items:center;
   gap: 120px;
+}
+
+li{
+  padding: var(--padding-medium) var(--padding-medium);
 }
 
 li a{
@@ -172,20 +177,38 @@ li a{
   margin-top: 6rem;
 }
 
-.hero-image .circle{
-  display: flex;
+.hero-image .circle-wrapper {
+  position: absolute;
   right: 22%;
   top: -8%;
   z-index: 5;
-  position: absolute;
+
+  width: 180px;
+  height: 180px;
+
+  display: flex;
   justify-content: center;
   align-items: center;
-  background-color: black;
-  height: 180px;
+}
+
+/* This is the black/dashed circle */
+.circle {
+  position: absolute;
   width: 180px;
-  text-align: center;
+  height: 180px;
+
+  background-color: black;
   border-radius: 50%;
-  border: 8px dashed var(--background-color) ;
+  border: 8px dashed var(--background-color);
+}
+
+/* Arrow stays in place */
+.circle-arrow {
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  z-index: 2;
 }
 .hero-image img{
   display: block;
@@ -229,4 +252,17 @@ li a{
   display: flex;
   gap: 4rem;
   width: max-content;
+}
+
+
+
+.nav-tags{
+  background-color: black;
+  color: white;
+  padding: var(--padding-medium) var(--padding-medium);
+  border-radius: 40px;
+  opacity: 0;
+}
+.nav-tags a{
+  color: var(--background-color);
 }

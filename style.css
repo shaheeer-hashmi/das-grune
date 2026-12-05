@@ -1,268 +1,321 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-html , body{
-    height: 100%;
-    width: 100%;
-}
-/* Variables */
-:root{
-  --background-color: #D5FF3F;
-  --text-color: #000000;
-  --padding-small: 0.5rem;   /* 8px */
-  --padding-medium: 1rem;    /* 16px */
-  --padding-large: 2rem;     /* 32px */
-  --padding-extralarge: 3rem;     /* 48px */
 
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
-/* giving background color and text color */
-main{
-  width: 100%;
 
-  background-color: var(--background-color);
-  color: var(--text-color);
+main {
+  background-color: #D5FF3F;
+  color: black;
+  overflow-x: hidden;
 }
-/* Navbar creation */
-nav{
+
+img {
+  max-width: 100%;
+}
+
+/* ---------- Navbar ---------- */
+nav {
   display: flex;
   justify-content: center;
-  align-items: center;
-  padding: var(--padding-extralarge);
+  padding: 40px 0;
 }
-/* Navbar Elements to center them */
-nav .nav-elements-container{
+
+.nav-container {
+  width: 80%;
   display: flex;
-  width: 70%;
   justify-content: space-between;
   align-items: center;
-  height: 50px;
 }
 
-
-/* a tags decoration */
-.nav-elements a{
-  text-decoration: none;
+.logo {
+  height: 22px;
 }
 
-/* a tags order and values */
-ul{
+ul {
   display: flex;
   list-style: none;
-  align-items:center;
-  gap: 120px;
+  gap: 40px;
 }
 
-li{
-  padding: var(--padding-medium) var(--padding-medium);
-}
-
-li a{
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  font-weight: bolder;
+li a {
+  display: block;
+  padding: 12px 16px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
   font-size: 18px;
-  color: var(--text-color);
+  border-radius: 40px;
+  transition: 0.3s;
 }
 
+/* hover effect */
+li a:hover {
+  background-color: black;
+  color: #D5FF3F;
+}
 
-
-
-/* main container lower */
-
-.main-container{
-  padding-top: 130px;
+/* ---------- Hero ---------- */
+.hero {
   display: flex;
   flex-direction: column;
-  align-items:center ;
-}
-
-.hero-container{
-  padding: var(--padding-large) var(--padding-medium) ;
-  display: flex;
-  width: 65%;
-  gap: 4rem;
-}
-
-/* Hero Text */
-.hero-container h1{
-  font-size: 175px;
-  font-weight: 700;
-  text-transform: uppercase;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  line-height: 10rem;
-}
-
-.playbutton-wrapper{
-  margin-top: 32px;
-  width: 320px;
-  height: 87px;
-  display: flex;
-  justify-self: center;
   align-items: center;
-  justify-content: flex-start;
-  padding: var(--padding-medium) var(--padding-medium);
+  padding-top: 60px;
+}
+
+.hero-top {
+  display: flex;
+  gap: 50px;
+  width: 80%;
+}
+
+.hero-top h1 {
+  font-size: 150px;
+  line-height: 130px;
+  text-transform: uppercase;
+}
+
+.hero-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 400px;
+}
+
+.play-wrapper {
+  width: 300px;
+  height: 87px;
+  padding: 10px;
   border-radius: 100px;
   background-image: url(https://cdn.prod.website-files.com/64e7340b7d897bf0c7179e52/64e743e6af6adbae4464fce6_Snimak%20ekrana%202023-08-23%20222754.jpg);
+  background-size: cover;
 }
 
-.playbutton-wrapper a{
+.play-wrapper a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 67px;
+  height: 67px;
   background-color: black;
   border-radius: 50%;
-  height: 80px;
-  width: 80px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
 }
 
+.hero-right p {
+  font-size: 22px;
+  margin-top: 30px;
+}
 
-
-.buttonandtext{
-  height: 300px;
+.hero-middle {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: space-between;
-  position: relative;
-}
-.text{
-  width: 520px;
-  
-}
-.text p{
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  font-size: 24px;
-  text-align: left;
+  align-items: center;
+  width: 60%;
+  margin-top: 40px;
 }
 
+.buttons {
+  display: flex;
+  gap: 30px;
+}
 
-.hero-lower{
+.buttons button {
   display: flex;
-  width: 65%;
   align-items: center;
-  justify-content: space-between;
-}
-.next-to-buttons{
-  display: flex;
-  gap: 20px;
-  align-items: center;
-}
-.next-to-buttons>:nth-child(1) {
-  width: 621px;
-  height: 7.89px;
-}
-.buttons{
-  display: flex;
-  gap: 3rem;
-}
-.buttons button{
-  text-align: center;
+  gap: 10px;
+  padding: 6px 16px;
   border: 1px solid black;
+  border-radius: 20px;
   background-color: transparent;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius:20px;
-  gap: 12px;
-  padding: 6px var(--padding-medium);
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  font-weight: 700;
-
+  font-weight: bold;
 }
 
-.hero-image{
+.line {
+  width: 400px;
+  height: 8px;
+}
+
+.hero-image {
   position: relative;
-  margin-top: 6rem;
+  width: 80%;
+  margin-top: 80px;
 }
 
-.hero-image .circle-wrapper {
-  position: absolute;
-  right: 22%;
-  top: -8%;
-  z-index: 5;
+.hero-image img {
+  width: 100%;
+  display: block;
+}
 
+/* ---------- Spinning circle ---------- */
+.circle-wrapper {
+  position: absolute;
+  top: -80px;
+  right: 22%;
   width: 180px;
   height: 180px;
-
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-/* This is the black/dashed circle */
 .circle {
   position: absolute;
   width: 180px;
   height: 180px;
-
   background-color: black;
   border-radius: 50%;
-  border: 8px dashed var(--background-color);
+  border: 8px dashed #D5FF3F;
+  animation: spin 8s linear infinite;
 }
 
-/* Arrow stays in place */
-.circle-arrow {
+.circle-wrapper img {
   position: absolute;
-  width: 90px;
-  height: 90px;
-  object-fit: contain;
-  z-index: 2;
-}
-.hero-image img{
-  display: block;
+  width: 95px;
+
 }
 
-.lower{
+
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* ---------- Moving text strip ---------- */
+.strip {
   background-color: black;
   height: 150px;
-  width: 100%;
-  display: flex;
-  gap: 4rem;
-  align-items: center;
-  overflow: hidden ;
-}
-
-.text-flow{
   display: flex;
   align-items: center;
-  flex-wrap: nowrap;
-  flex-grow: 0;
-  /* gap: 4rem; */
-
+  overflow: hidden;
 }
 
-.text-flow h1{
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  color: var(--background-color);
-  text-transform: uppercase;
+.strip-inner {
+  display: flex;
+  width: max-content;
+  animation: move 30s linear infinite;
+}
+
+.set {
+  display: flex;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  padding-right: 60px;
+}
+
+.item h2 {
+  color: #D5FF3F;
   font-size: 60px;
+  text-transform: uppercase;
   white-space: nowrap;
 }
 
-
-
-
-.set{
-  display: flex;
-  gap: 4rem;
-}
-.text-holder{
-  display: flex;
-  gap: 4rem;
-  width: max-content;
+@keyframes move {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
 }
 
+/* ---------- Tablet ---------- */
+@media (max-width: 900px) {
+  .hero-top {
+    flex-direction: column;
+  }
 
+  .hero-top h1 {
+    font-size: 100px;
+    line-height: 90px;
+  }
 
-.nav-tags{
-  background-color: black;
-  color: white;
-  padding: var(--padding-medium) var(--padding-medium);
-  border-radius: 40px;
-  opacity: 0;
+  .hero-right {
+    width: 100%;
+  }
+
+  .line {
+    display: none;
+  }
+
+  .circle-wrapper {
+    right: 5%;
+  }
 }
-.nav-tags a{
-  color: var(--background-color);
+
+/* ---------- Phone ---------- */
+@media (max-width: 600px) {
+  nav {
+    padding: 20px 0;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  ul {
+    gap: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  li a {
+    font-size: 15px;
+    padding: 8px 10px;
+  }
+
+  .hero-top h1 {
+    font-size: 60px;
+    line-height: 60px;
+  }
+
+  .hero-right p {
+    font-size: 18px;
+  }
+
+  .hero-middle {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-image {
+    margin-top: 60px;
+  }
+
+  .circle-wrapper {
+    width: 100px;
+    height: 100px;
+    top: -50px;
+  }
+
+  .circle {
+    width: 100px;
+    height: 100px;
+    border: 5px dashed #D5FF3F;
+  }
+
+  .circle-wrapper img {
+    width: 50px;
+  }
+
+  .strip {
+    height: 100px;
+  }
+
+  .item h2 {
+    font-size: 30px;
+  }
+
+  .item img {
+    width: 30px;
+  }
 }
